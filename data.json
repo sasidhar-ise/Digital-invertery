@@ -1,0 +1,1 @@
+{"title":"Chicken Invaders: Galactic Defense","startingLives":5,"startingMissiles":3,"startingPower":1,"startingBombs":5,"bossEvery":5,"waves":["FEATHER FRENZY","GREEN WING SQUADRON","PURPLE SKY RAIDERS","EGG-STORM ASSAULT","THE MEGA ROOSTER"],"enemies":[{"type":"white","hp":1,"points":10},{"type":"green","hp":2,"points":20},{"type":"purple","hp":3,"points":35}]}
